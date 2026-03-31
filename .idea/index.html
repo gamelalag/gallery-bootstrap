@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Image Gallery</title>
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+    <style>
+        /* Chỉnh lại một chút cho đẹp giống hệt mẫu */
+        body {
+            padding: 20px;
+        }
+        .caption p {
+            text-align: center;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Responsive Image Gallery</h2>
+    <p>Resize the browser window to see the effect.</p>
+
+    <div class="row">
+
+        <div class="col-md-3 col-sm-6 col-xs-12">
+            <div class="thumbnail">
+                <a href="https://www.w3schools.com/css/img_fjords.jpg" target="_blank">
+                    <img src="https://www.w3schools.com/css/img_fjords.jpg" alt="Trolltunga, Norway" style="width:100%">
+                    <div class="caption">
+                        <p>Add a description of the image here</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6 col-xs-12">
+            <div class="thumbnail">
+                <a href="https://www.w3schools.com/css/img_forest.jpg" target="_blank">
+                    <img src="https://www.w3schools.com/css/img_forest.jpg" alt="Forest" style="width:100%">
+                    <div class="caption">
+                        <p>Add a description of the image here</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6 col-xs-12">
+            <div class="thumbnail">
+                <a href="https://www.w3schools.com/css/img_lights.jpg" target="_blank">
+                    <img src="https://www.w3schools.com/css/img_lights.jpg" alt="Northern Lights" style="width:100%">
+                    <div class="caption">
+                        <p>Add a description of the image here</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6 col-xs-12">
+            <div class="thumbnail">
+                <a href="https://www.w3schools.com/css/img_mountains.jpg" target="_blank">
+                    <img src="https://www.w3schools.com/css/img_mountains.jpg" alt="Mountains" style="width:100%">
+                    <div class="caption">
+                        <p>Add a description of the image here</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+    </div> <hr>
+    <p>This example use media queries to re-arrange the images on different screen sizes: for screens larger than 700px wide, it will show four images side by side, for screens smaller than 700px, it will show two images side by side. For screens smaller than 500px, the images will stack vertically (100%).</p>
+
+</div>
+
+</body>
+</html>
